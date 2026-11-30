@@ -19,12 +19,12 @@ const categories = [
   {
     title: 'Astrophotography',
     category: 'astrophotography',
-    image: '/images/integration_ABE.jpg',
+    image: '/images/photos/astrophotography/orion-over-sands.jpg',
   },
   {
     title: 'Landscape',
     category: 'landscape',
-    image: '/images/Lorestan Landscape.jpg',
+    image: '/images/photos/nature/shooshtar-structures.jpg',
   },
   {
     title: 'Industrial Photography',

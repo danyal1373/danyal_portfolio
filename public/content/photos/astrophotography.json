@@ -4,70 +4,256 @@
   "category": "astrophotography",
   "images": [
     {
-      "id": "integration-abe",
-      "src": "/images/integration_ABE.jpg",
-      "alt": "Astrophotography integration ABE",
-      "title": "Integration ABE",
-      "description": "Astrophotography capture showing celestial integration",
-      "date": "2023-08-15",
-      "location": "Dark Sky Site, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/2.8, 20s, ISO 3200"
+      "id": "bam-startrail",
+      "src": "/images/photos/Astrophotography/bam-startrail.jpg",
+      "alt": "Bam Startrail astrophotography",
+      "title": "Bam Startrail",
+      "description": "Astrophotography capture: Bam Startrail.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "orion-nebula",
-      "src": "/images/photos/astrophotography/orion-nebula.jpg",
-      "alt": "Orion Nebula deep space object",
-      "title": "Orion Nebula",
-      "description": "Deep space photography of the Orion Nebula",
-      "date": "2023-12-20",
-      "location": "Dark Sky Site, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/4, 300s, ISO 1600"
+      "id": "comet-lemmon-a6",
+      "src": "/images/photos/Astrophotography/comet-lemmon-a6.jpg",
+      "alt": "Comet Lemmon A6 astrophotography",
+      "title": "Comet Lemmon A6",
+      "description": "Astrophotography capture: Comet Lemmon A6.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "star-trails",
-      "src": "/images/photos/astrophotography/star-trails.jpg",
-      "alt": "Star trails over landscape",
-      "title": "Star Trails",
-      "description": "Long exposure showing star movement across the night sky",
-      "date": "2023-07-10",
-      "location": "Desert, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/2.8, 1800s, ISO 800"
+      "id": "dual-ways",
+      "src": "/images/photos/Astrophotography/dual-ways.jpg",
+      "alt": "Dual Ways astrophotography",
+      "title": "Dual Ways",
+      "description": "Astrophotography capture: Dual Ways.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "moon-crater",
-      "src": "/images/photos/astrophotography/moon-crater.jpg",
-      "alt": "Detailed moon crater photography",
-      "title": "Lunar Crater",
-      "description": "High-resolution shot of lunar surface features",
-      "date": "2023-09-05",
-      "location": "Backyard Observatory",
-      "camera": "Canon EOS R6",
-      "settings": "f/8, 1/125s, ISO 100"
+      "id": "eagle-neb",
+      "src": "/images/photos/Astrophotography/eagle-neb.jpg",
+      "alt": "Eagle Nebula astrophotography",
+      "title": "Eagle Nebula",
+      "description": "Astrophotography capture: Eagle Nebula.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "aurora-borealis",
-      "src": "/images/photos/astrophotography/aurora-borealis.jpg",
-      "alt": "Aurora Borealis in night sky",
-      "title": "Aurora Borealis",
-      "description": "Northern lights captured during geomagnetic storm",
-      "date": "2023-03-15",
-      "location": "Northern Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/2.8, 15s, ISO 1600"
+      "id": "elephant-trunk-neb",
+      "src": "/images/photos/Astrophotography/elephant-trunk-neb.jpg",
+      "alt": "Elephant Trunk Nebula astrophotography",
+      "title": "Elephant Trunk Nebula",
+      "description": "Astrophotography capture: Elephant Trunk Nebula.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "galaxy-cluster",
-      "src": "/images/photos/astrophotography/galaxy-cluster.jpg",
-      "alt": "Distant galaxy cluster",
-      "title": "Galaxy Cluster",
-      "description": "Deep field photography of distant galaxies",
-      "date": "2023-11-30",
-      "location": "Dark Sky Site, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/4, 600s, ISO 800"
+      "id": "gemenid-meteor",
+      "src": "/images/photos/Astrophotography/gemenid-meteor.jpg",
+      "alt": "Gemenid Meteor astrophotography",
+      "title": "Gemenid Meteor",
+      "description": "Astrophotography capture: Gemenid Meteor.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "greek-ship",
+      "src": "/images/photos/Astrophotography/greek-ship.jpg",
+      "alt": "Greek Ship astrophotography",
+      "title": "Greek Ship",
+      "description": "Astrophotography capture: Greek Ship.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "horse-head-neb",
+      "src": "/images/photos/Astrophotography/horse-head-neb.jpg",
+      "alt": "Horse Head Nebula astrophotography",
+      "title": "Horse Head Nebula",
+      "description": "Astrophotography capture: Horse Head Nebula.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "ic4628s",
+      "src": "/images/photos/Astrophotography/IC4628s.jpg",
+      "alt": "IC4628s astrophotography",
+      "title": "IC4628s",
+      "description": "Astrophotography capture: IC4628s.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "loot-wall",
+      "src": "/images/photos/Astrophotography/loot-wall.jpg",
+      "alt": "Loot Wall astrophotography",
+      "title": "Loot Wall",
+      "description": "Astrophotography capture: Loot Wall.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "luna-cloud",
+      "src": "/images/photos/Astrophotography/luna-cloud.jpg",
+      "alt": "Luna Cloud astrophotography",
+      "title": "Luna Cloud",
+      "description": "Astrophotography capture: Luna Cloud.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "lunar-eclipse-01",
+      "src": "/images/photos/Astrophotography/lunar-eclipse-01.jpg",
+      "alt": "Lunar Eclipse 01 astrophotography",
+      "title": "Lunar Eclipse 01",
+      "description": "Astrophotography capture: Lunar Eclipse 01.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "lunar-eclipse-02",
+      "src": "/images/photos/Astrophotography/lunar-eclipse-02.jpg",
+      "alt": "Lunar Eclipse 02 astrophotography",
+      "title": "Lunar Eclipse 02",
+      "description": "Astrophotography capture: Lunar Eclipse 02.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "lunar-eclipse-03",
+      "src": "/images/photos/Astrophotography/lunar-eclipse-03.jpg",
+      "alt": "Lunar Eclipse 03 astrophotography",
+      "title": "Lunar Eclipse 03",
+      "description": "Astrophotography capture: Lunar Eclipse 03.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "lunar-eclipse-04",
+      "src": "/images/photos/Astrophotography/lunar-eclipse-04.jpg",
+      "alt": "Lunar Eclipse 04 astrophotography",
+      "title": "Lunar Eclipse 04",
+      "description": "Astrophotography capture: Lunar Eclipse 04.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "milky-way-arc",
+      "src": "/images/photos/Astrophotography/milky-way-arc.jpg",
+      "alt": "Milky Way Arc astrophotography",
+      "title": "Milky Way Arc",
+      "description": "Astrophotography capture: Milky Way Arc.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "milky-way-core",
+      "src": "/images/photos/Astrophotography/milky-way-core.jpg",
+      "alt": "Milky Way Core astrophotography",
+      "title": "Milky Way Core",
+      "description": "Astrophotography capture: Milky Way Core.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "milky-way-over-hill",
+      "src": "/images/photos/Astrophotography/milky-way-over-hill.jpg",
+      "alt": "Milky Way Over Hill astrophotography",
+      "title": "Milky Way Over Hill",
+      "description": "Astrophotography capture: Milky Way Over Hill.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "milky-way-pano",
+      "src": "/images/photos/Astrophotography/milky-way-pano.jpg",
+      "alt": "Milky Way Pano astrophotography",
+      "title": "Milky Way Pano",
+      "description": "Astrophotography capture: Milky Way Pano.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "milky-way-tent",
+      "src": "/images/photos/Astrophotography/milky-way-tent.jpg",
+      "alt": "Milky Way Tent astrophotography",
+      "title": "Milky Way Tent",
+      "description": "Astrophotography capture: Milky Way Tent.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "milky-way01",
+      "src": "/images/photos/Astrophotography/milky-way01.jpg",
+      "alt": "Milky Way 01 astrophotography",
+      "title": "Milky Way 01",
+      "description": "Astrophotography capture: Milky Way 01.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "milky-way02",
+      "src": "/images/photos/Astrophotography/milky-way02.jpg",
+      "alt": "Milky Way 02 astrophotography",
+      "title": "Milky Way 02",
+      "description": "Astrophotography capture: Milky Way 02.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "moon-rise",
+      "src": "/images/photos/Astrophotography/moon-rise.jpg",
+      "alt": "Moon Rise astrophotography",
+      "title": "Moon Rise",
+      "description": "Astrophotography capture: Moon Rise.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "orion-belt",
+      "src": "/images/photos/Astrophotography/orion-belt.jpg",
+      "alt": "Orion Belt astrophotography",
+      "title": "Orion Belt",
+      "description": "Astrophotography capture: Orion Belt.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "orion-man",
+      "src": "/images/photos/Astrophotography/orion-man.jpg",
+      "alt": "Orion Man astrophotography",
+      "title": "Orion Man",
+      "description": "Astrophotography capture: Orion Man.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "orion-over-sands",
+      "src": "/images/photos/Astrophotography/orion-over-sands.jpg",
+      "alt": "Orion Over Sands astrophotography",
+      "title": "Orion Over Sands",
+      "description": "Astrophotography capture: Orion Over Sands.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "salt-lake",
+      "src": "/images/photos/Astrophotography/salt-lake.jpg",
+      "alt": "Salt Lake astrophotography",
+      "title": "Salt Lake",
+      "description": "Astrophotography capture: Salt Lake.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "solar-eclipse",
+      "src": "/images/photos/Astrophotography/solar-eclipse.jpg",
+      "alt": "Solar Eclipse astrophotography",
+      "title": "Solar Eclipse",
+      "description": "Astrophotography capture: Solar Eclipse.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     }
   ]
-} 
+}

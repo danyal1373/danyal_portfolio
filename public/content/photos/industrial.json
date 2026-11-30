@@ -4,70 +4,67 @@
   "category": "industrial",
   "images": [
     {
-      "id": "industrial-img-2322",
-      "src": "/images/IMG_2322.JPG",
-      "alt": "Industrial photography IMG_2322",
-      "title": "Industrial Scene",
-      "description": "Industrial photography showcasing engineering and design",
-      "date": "2023-04-10",
-      "location": "Industrial Site, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/8, 1/60s, ISO 400"
+      "id": "hom-01",
+      "src": "/images/photos/Product/hom-01.jpg",
+      "alt": "Hom 01 product photo",
+      "title": "Hom 01",
+      "description": "Product photography capture: Hom 01.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "bridge-architecture",
-      "src": "/images/photos/industrial/bridge-architecture.jpg",
-      "alt": "Modern bridge architecture",
-      "title": "Bridge Architecture",
-      "description": "Modern engineering and architectural design",
-      "date": "2023-03-22",
-      "location": "Tehran, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/11, 1/125s, ISO 100"
+      "id": "hom-02",
+      "src": "/images/photos/Product/hom-02.jpg",
+      "alt": "Hom 02 product photo",
+      "title": "Hom 02",
+      "description": "Product photography capture: Hom 02.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "power-plant",
-      "src": "/images/photos/industrial/power-plant.jpg",
-      "alt": "Power plant industrial complex",
-      "title": "Power Plant",
-      "description": "Energy infrastructure and industrial facilities",
-      "date": "2023-05-18",
-      "location": "Power Plant, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/8, 1/250s, ISO 200"
+      "id": "hom-04",
+      "src": "/images/photos/Product/hom-04.jpg",
+      "alt": "Hom 04 product photo",
+      "title": "Hom 04",
+      "description": "Product photography capture: Hom 04.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "construction-site",
-      "src": "/images/photos/industrial/construction-site.jpg",
-      "alt": "Construction site with heavy machinery",
-      "title": "Construction Site",
-      "description": "Modern construction and development projects",
-      "date": "2023-06-05",
-      "location": "Tehran, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/8, 1/125s, ISO 200"
+      "id": "home-03",
+      "src": "/images/photos/Product/home-03.jpg",
+      "alt": "Home 03 product photo",
+      "title": "Home 03",
+      "description": "Product photography capture: Home 03.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "warehouse-interior",
-      "src": "/images/photos/industrial/warehouse-interior.jpg",
-      "alt": "Warehouse interior with organized storage",
-      "title": "Warehouse Interior",
-      "description": "Logistics and storage facility photography",
-      "date": "2023-07-12",
-      "location": "Logistics Center, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/5.6, 1/60s, ISO 800"
+      "id": "story-1",
+      "src": "/images/photos/Product/Story_1.jpg",
+      "alt": "Story 1 product photo",
+      "title": "Story 1",
+      "description": "Product photography capture: Story 1.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     },
     {
-      "id": "refinery-complex",
-      "src": "/images/photos/industrial/refinery-complex.jpg",
-      "alt": "Oil refinery complex at sunset",
-      "title": "Refinery Complex",
-      "description": "Petrochemical facilities and industrial infrastructure",
-      "date": "2023-08-20",
-      "location": "Refinery Complex, Iran",
-      "camera": "Canon EOS R6",
-      "settings": "f/8, 1/125s, ISO 100"
+      "id": "story-2",
+      "src": "/images/photos/Product/Story_2.jpg",
+      "alt": "Story 2 product photo",
+      "title": "Story 2",
+      "description": "Product photography capture: Story 2.",
+      "date": "Unknown date",
+      "location": "Unknown location"
+    },
+    {
+      "id": "story-3",
+      "src": "/images/photos/Product/Story_3.jpg",
+      "alt": "Story 3 product photo",
+      "title": "Story 3",
+      "description": "Product photography capture: Story 3.",
+      "date": "Unknown date",
+      "location": "Unknown location"
     }
   ]
 } 
