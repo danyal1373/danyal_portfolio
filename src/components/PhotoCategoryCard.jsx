@@ -1,12 +1,29 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Card, Box, Typography } from '@mui/material';
 import { useNavigate } from 'react-router-dom';
 import { useGlassmorphism } from '../hooks/useGlassmorphism';
 
 export default function PhotoCategoryCard({ title, image, category }) {
   const [hover, setHover] = useState(false);
+  const [imageReady, setImageReady] = useState(false);
   const navigate = useNavigate();
   const glassmorphism = useGlassmorphism();
+  const safeImageSrc = encodeURI(image);
+
+  useEffect(() => {
+    let isCancelled = false;
+    const img = new window.Image();
+    img.onload = () => {
+      if (!isCancelled) setImageReady(true);
+    };
+    img.onerror = () => {
+      if (!isCancelled) setImageReady(false);
+    };
+    img.src = safeImageSrc;
+    return () => {
+      isCancelled = true;
+    };
+  }, [safeImageSrc]);
   const noisyBackgroundStyle = {
     position: 'relative',
     overflow: 'hidden',
@@ -47,12 +64,28 @@ export default function PhotoCategoryCard({ title, image, category }) {
           inset: 0,
           width: '100%',
           height: '100%',
-          backgroundImage: `url(${image})`,
+          backgroundImage: `url("${safeImageSrc}")`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           zIndex: 0,
-          transition: 'opacity 0.4s',
-          opacity: hover ? 1 : 0,
+          transition: 'opacity 0.35s ease',
+          opacity: hover && imageReady ? 1 : 0,
+        }}
+      />
+      <Box
+        sx={{
+          position: 'absolute',
+          inset: 0,
+          zIndex: 0,
+          opacity: imageReady ? 0 : 1,
+          transition: 'opacity 0.35s ease',
+          background: 'linear-gradient(115deg, rgba(255,255,255,0.05) 8%, rgba(255,255,255,0.18) 18%, rgba(255,255,255,0.05) 33%)',
+          backgroundSize: '200% 100%',
+          animation: 'photoShimmer 1.4s ease-in-out infinite',
+          '@keyframes photoShimmer': {
+            '0%': { backgroundPosition: '200% 0' },
+            '100%': { backgroundPosition: '-200% 0' },
+          },
         }}
       />
       {/* Foreground card */}
@@ -71,7 +104,7 @@ export default function PhotoCategoryCard({ title, image, category }) {
           position: 'relative',
           zIndex: 1,
           transition: 'opacity 0.4s',
-          opacity: hover ? 0 : 1,
+          opacity: hover && imageReady ? 0 : 1,
         }}
       >
         <Typography variant="subtitle2" sx={{ color: 'text.secondary', p: 2 }}>

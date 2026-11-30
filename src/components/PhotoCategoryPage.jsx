@@ -375,7 +375,7 @@ export default function PhotoCategoryPage() {
             <Box sx={{ maxWidth: '100%', maxHeight: '100%', textAlign: 'center' }}>
               <Box
                 component="img"
-                src={currentImage.src}
+                src={encodeURI(currentImage.src)}
                 alt={currentImage.alt}
                 sx={{
                   maxWidth: '100%',
@@ -408,6 +408,12 @@ function PhotoCard({ image, onClick }) {
   const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
   const glassmorphism = useGlassmorphism();
   const [hover, setHover] = useState(false);
+  const [imageReady, setImageReady] = useState(false);
+  const safeImageSrc = encodeURI(image.src);
+
+  useEffect(() => {
+    setImageReady(false);
+  }, [safeImageSrc]);
 
   const noisyBackgroundStyle = {
     position: 'relative',
@@ -455,15 +461,36 @@ function PhotoCard({ image, onClick }) {
       >
         <Box
           component="img"
-          src={image.src}
+          src={safeImageSrc}
           alt={image.alt}
+          loading="lazy"
+          decoding="async"
+          onLoad={() => setImageReady(true)}
+          onError={() => setImageReady(false)}
           sx={{
             width: '100%',
             height: '100%',
             display: 'block',
             objectFit: 'cover',
-            transition: 'transform 0.3s ease',
+            opacity: imageReady ? 1 : 0,
+            backgroundColor: theme.palette.action.hover,
+            transition: 'opacity 0.35s ease, transform 0.3s ease',
             transform: isDesktop && hover ? 'scale(1.05)' : 'scale(1)',
+          }}
+        />
+        <Box
+          sx={{
+            position: 'absolute',
+            inset: 0,
+            opacity: imageReady ? 0 : 1,
+            transition: 'opacity 0.35s ease',
+            background: `linear-gradient(110deg, ${theme.palette.action.hover} 8%, ${theme.palette.action.selected} 18%, ${theme.palette.action.hover} 33%)`,
+            backgroundSize: '200% 100%',
+            animation: 'galleryShimmer 1.4s ease-in-out infinite',
+            '@keyframes galleryShimmer': {
+              '0%': { backgroundPosition: '200% 0' },
+              '100%': { backgroundPosition: '-200% 0' },
+            },
           }}
         />
         

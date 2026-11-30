@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { styled } from '@mui/material/styles';
 import { Box, Typography, Card, Link, useTheme } from '@mui/material';
 import PhotoCategoryCard from './components/PhotoCategoryCard';
@@ -19,12 +19,12 @@ const categories = [
   {
     title: 'Astrophotography',
     category: 'astrophotography',
-    image: '/images/photos/astrophotography/orion-over-sands.jpg',
+    image: '/images/photos/Astrophotography/orion-over-sands.jpg',
   },
   {
     title: 'Landscape',
     category: 'landscape',
-    image: '/images/photos/nature/shooshtar-structures.jpg',
+    image: '/images/photos/Nature/shooshtar-structures.jpg',
   },
   {
     title: 'Industrial Photography',
@@ -36,6 +36,35 @@ const categories = [
 function PhotosPage() {
   const theme = useTheme();
   const glassmorphism = useGlassmorphism();
+
+  useEffect(() => {
+    const warmImage = (src) => {
+      const img = new window.Image();
+      img.decoding = 'async';
+      img.src = encodeURI(src);
+    };
+
+    categories.forEach((cat) => warmImage(cat.image));
+
+    const preloadCategoryImages = async (cat) => {
+      try {
+        const response = await fetch(`/content/photos/${cat.category}.json`);
+        if (!response.ok) return;
+        const data = await response.json();
+        const candidates = Array.isArray(data?.images) ? data.images.slice(0, 12) : [];
+        candidates.forEach((item) => {
+          if (item?.src) warmImage(item.src);
+        });
+      } catch (error) {
+        // Warm-up should never block the page; failures are non-critical.
+      }
+    };
+
+    categories.forEach((cat) => {
+      preloadCategoryImages(cat);
+    });
+  }, []);
+
   const noisyBackgroundStyle = {
     position: 'relative',
     overflow: 'hidden',
